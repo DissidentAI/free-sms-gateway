@@ -10,6 +10,7 @@ A lightweight, security-conscious REST gateway for routing notifications from mu
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Deploy-Docker-2496ED?logo=docker&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://gist.github.com/DissidentAI/13586888094ffe224583055533c2e876)
 
 [**Quick start**](#-quick-start) · [**API reference**](#-api-reference) · [**Security**](#-security) · [**Documentation française**](docs/README.fr.md) · [**Production checklist (FR)**](docs/PRODUCTION_CHECKLIST.fr.md)
 
